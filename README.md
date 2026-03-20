@@ -4,6 +4,8 @@ A terminal UI for browsing [DevDocs](https://devdocs.io) documentation offline.
 
 ![Rust](https://img.shields.io/badge/rust-stable-orange)
 
+![screenshot](./screenshot.png)
+
 ## Features
 
 - Browse 400+ documentation sets from DevDocs in your terminal
